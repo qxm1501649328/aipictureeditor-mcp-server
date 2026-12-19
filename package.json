@@ -1,0 +1,51 @@
+{
+  "name": "@aipictureeditor/mcp-server",
+  "version": "0.1.0",
+  "description": "Generate and edit images from MCP clients, including local image uploads.",
+  "mcpName": "io.github.qxm1501649328/aipictureeditor-mcp-server",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "aipictureeditor-mcp-server": "./dist/cli.js"
+  },
+  "files": ["dist", "README.md", "LICENSE", "server.json"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qxm1501649328/aipictureeditor-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/qxm1501649328/aipictureeditor-mcp-server/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ai-image-editor",
+    "image-generation",
+    "image-editing",
+    "claude",
+    "cursor",
+    "aipictureeditor"
+  ],
+  "homepage": "https://aipictureeditor.net",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepack": "npm run build",
+    "test": "npm run build && node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.4.3",
+    "file-type": "22.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.0",
+    "typescript": "^5.8.3"
+  }
+}

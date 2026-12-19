@@ -1,0 +1,47 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.qxm1501649328/aipictureeditor-mcp-server",
+  "title": "AI Picture Editor",
+  "description": "Generate and edit images, check credits and track image tasks with AI Picture Editor.",
+  "version": "0.1.0",
+  "websiteUrl": "https://aipictureeditor.net",
+  "repository": {
+    "url": "https://github.com/qxm1501649328/aipictureeditor-mcp-server",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@aipictureeditor/mcp-server",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "AIPICTUREEDITOR_API_KEY",
+          "description": "API key from https://aipictureeditor.net/settings/api-keys",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "AIPICTUREEDITOR_MCP_URL",
+          "description": "Optional trusted MCP endpoint override",
+          "default": "https://aipictureeditor.net/api/mcp"
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://aipictureeditor.net/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Enter Bearer followed by a space and your API key.",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
