@@ -6,12 +6,17 @@
   "license": "MIT",
   "type": "module",
   "bin": {
-    "aipictureeditor-mcp-server": "./dist/cli.js"
+    "aipictureeditor-mcp-server": "dist/cli.js"
   },
-  "files": ["dist", "README.md", "LICENSE", "server.json"],
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/qxm1501649328/aipictureeditor-mcp-server.git"
+    "url": "git+https://github.com/qxm1501649328/aipictureeditor-mcp-server.git"
   },
   "bugs": {
     "url": "https://github.com/qxm1501649328/aipictureeditor-mcp-server/issues"
